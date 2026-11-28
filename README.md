@@ -2,7 +2,7 @@
 
 CSV file restructuring tool with file encoding normalization functionality. Created primarily as importing helper for [GnuCash](https://gnucash.org), which accepts CSV files with transaction history.
 
-CSV files with exported from banking systems come in different formats and encodings. Importing them without preprocessing may cause display issues. Fixing file encoding and making CSV data fit user's custom format before every import can quickly become a chore.
+CSV files exported from banking systems come in different formats and encodings. Importing them without preprocessing may cause display issues and erratic amount determination. Fixing file encoding and making CSV data fit user's custom format before every import can quickly become a chore.
 
 imp does the heavy lifting for you - specify your desired structure, let imp work its magic, then import the transformed CSV into your program. You may also choose to create a collection of presets - settings tailored for a particular task - so that you do not need to type complicated commands every time.
 
