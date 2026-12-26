@@ -58,5 +58,4 @@ func TestOpenUTF8(t *testing.T) {
 			t.Fatalf("normalized '%s' file is not equal to the UTF-8 reference", c)
 		}
 	}
-
 }
