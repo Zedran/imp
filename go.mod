@@ -1,7 +1,7 @@
 module github.com/Zedran/imp
 
-go 1.25.0
+go 1.26.0
 
-require golang.org/x/net v0.57.0
+require golang.org/x/net v0.65.0
 
-require golang.org/x/text v0.40.0 // indirect
+require golang.org/x/text v0.45.0 // indirect
