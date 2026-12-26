@@ -40,7 +40,7 @@ func OpenUTF8(path, enc string) (io.ReadCloser, error) {
 	}
 
 	if path == utils.USE_STD_STREAM {
-		return io.NopCloser(os.Stdout), nil
+		return io.NopCloser(os.Stdin), nil
 	}
 
 	f, err := os.Open(path)
